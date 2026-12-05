@@ -1,0 +1,145 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "255e67d5-78ac-43bd-ae2f-1d880a5c9e64")
+	(paper "A4")
+	(title_block
+		(title "ESP32-S3 Sensorboard")
+		(date "2026-12-04")
+		(rev "A")
+	)
+	(lib_symbols)
+	(sheet
+		(at 49.53 125.73)
+		(size 48.26 26.67)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "7ce0f6c3-1a8a-4003-be67-508079ac08b4")
+		(property "Sheetname" "Stecker"
+			(at 49.53 125.0184 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "stecker.kicad_sch"
+			(at 49.53 152.9846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "sensorboard"
+				(path "/255e67d5-78ac-43bd-ae2f-1d880a5c9e64"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 49.53 85.09)
+		(size 46.99 26.67)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "943941ee-6c0f-4101-ab61-9912e8f54587")
+		(property "Sheetname" "ESP32"
+			(at 49.53 84.3784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "esp32.kicad_sch"
+			(at 49.53 112.3446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "sensorboard"
+				(path "/255e67d5-78ac-43bd-ae2f-1d880a5c9e64"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 49.53 41.91)
+		(size 46.99 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "eabc7498-cb26-4738-a4ff-fdb71939eabd")
+		(property "Sheetname" "Versorgung"
+			(at 49.53 41.1984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "versorgung.kicad_sch"
+			(at 49.53 67.8946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "sensorboard"
+				(path "/255e67d5-78ac-43bd-ae2f-1d880a5c9e64"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
