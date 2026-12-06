@@ -624,6 +624,10 @@
     [
       "7ce0f6c3-1a8a-4003-be67-508079ac08b4",
       "Stecker"
+    ],
+    [
+      "c60671b1-7beb-419a-b911-b4b39c79bbce",
+      "RS485"
     ]
   ],
   "text_variables": {}
